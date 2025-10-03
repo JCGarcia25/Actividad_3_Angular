@@ -1,0 +1,206 @@
+/* Custom Navbar Styles */
+.custom-navbar {
+    width: 100%;
+    background: linear-gradient(90deg, #0072ff 0%, #00c6ff 100%);
+    box-shadow: 0 4px 24px rgba(0,0,0,0.10);
+    border-bottom: 2px solid #38f9d7;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 100;
+}
+.navbar-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.7rem 2rem;
+}
+.navbar-brand {
+    font-size: 1.7rem;
+    color: #fff !important;
+    letter-spacing: 1px;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-weight: 700;
+    text-decoration: none;
+}
+.navbar-icon {
+    font-size: 1.7rem;
+    margin-right: 0.3rem;
+}
+.navbar-links ul {
+    display: flex;
+    gap: 0.5rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+.navbar-links li {
+    display: flex;
+}
+.nav-link {
+    color: #fff !important;
+    padding: 0.6rem 1.2rem;
+    border-radius: 0.7rem;
+    font-size: 1.08rem;
+    font-weight: 500;
+    transition: background 0.2s, color 0.2s, box-shadow 0.2s;
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+    text-decoration: none;
+}
+.nav-link:hover {
+    background: linear-gradient(90deg, #43e97b 0%, #38f9d7 100%);
+    color: #fff !important;
+    box-shadow: 0 2px 10px rgba(67,233,123,0.15);
+}
+.nav-link.active {
+    background: linear-gradient(90deg, #fc5c7d 0%, #6a82fb 100%);
+    color: #fff !important;
+    font-weight: 700;
+    box-shadow: 0 2px 10px rgba(106,130,251,0.18);
+}
+.nav-icon {
+    font-size: 1.2rem;
+    margin-right: 0.2rem;
+}
+/* Navbar Toggle for mobile */
+.navbar-toggle-checkbox {
+    display: none;
+}
+.navbar-toggle-label {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+    width: 32px;
+    height: 32px;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+.navbar-toggle-label span {
+    display: block;
+    height: 4px;
+    width: 100%;
+    background: #fff;
+    border-radius: 2px;
+    transition: 0.3s;
+}
+@media (max-width: 900px) {
+    .navbar-content {
+        padding: 0.7rem 1rem;
+    }
+}
+@media (max-width: 700px) {
+    .navbar-content {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 0.7rem 0.5rem;
+    }
+    .navbar-links ul {
+        flex-direction: column;
+        gap: 0.2rem;
+        width: 100%;
+    }
+    .navbar-links {
+        width: 100%;
+        display: none;
+        margin-top: 0.5rem;
+    }
+    .navbar-toggle-label {
+        display: flex;
+        margin-left: auto;
+    }
+    .navbar-toggle-checkbox:checked ~ .navbar-links {
+        display: block;
+    }
+}
+
+/* Modern navbar styles */
+* {
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+.navbar {
+    background: linear-gradient(90deg, #0072ff 0%, #00c6ff 100%) !important;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.10);
+    border-bottom: 2px solid #38f9d7;
+}
+
+.navbar-brand {
+    font-size: 1.7rem;
+    color: #fff !important;
+    letter-spacing: 1px;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: color 0.3s;
+}
+.navbar-brand i {
+    font-size: 1.5rem;
+    color: #38f9d7;
+}
+.navbar-brand:hover {
+    color: #38f9d7 !important;
+}
+
+.nav-link {
+    color: #fff !important;
+    padding: 0.6rem 1.2rem !important;
+    border-radius: 0.7rem;
+    margin: 0 0.3rem;
+    font-size: 1.08rem;
+    font-weight: 500;
+    transition: background 0.2s, color 0.2s, box-shadow 0.2s;
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+}
+.nav-link:hover {
+    background: linear-gradient(90deg, #43e97b 0%, #38f9d7 100%);
+    color: #fff !important;
+    box-shadow: 0 2px 10px rgba(67,233,123,0.15);
+}
+.nav-link.active {
+    background: linear-gradient(90deg, #fc5c7d 0%, #6a82fb 100%);
+    color: #fff !important;
+    font-weight: 700;
+    box-shadow: 0 2px 10px rgba(106,130,251,0.18);
+}
+.nav-link i {
+    font-size: 1.1rem;
+    color: #ffd200;
+    transition: transform 0.3s, color 0.3s;
+}
+.nav-link:hover i {
+    transform: scale(1.15);
+    color: #fff700;
+}
+
+.navbar-toggler {
+    border: none;
+    background: #38f9d7;
+    border-radius: 0.5rem;
+}
+.navbar-toggler:focus {
+    box-shadow: 0 0 0 0.2rem #38f9d7;
+}
+
+.navbar-nav {
+    align-items: center;
+}
+
+@media (max-width: 992px) {
+    .navbar-nav {
+        text-align: center;
+        padding-top: 1rem;
+    }
+    .nav-item {
+        margin: 0.3rem 0;
+    }
+}

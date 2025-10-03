@@ -1,0 +1,85 @@
+
+<div class="car-page-wrapper">
+    <!-- Header Section -->
+    <div class="car-header">
+        <h1 class="display-4">
+            <span class="car-icon">🚗</span> Gestión de Vehículos
+        </h1>
+        <p class="lead">Administra la información de tu vehículo</p>
+    </div>
+
+    <div class="car-content">
+        <div class="car-info-card">
+            <div class="car-info-header">Información del Vehículo</div>
+            <div class="car-info-body">
+                <div class="car-info-row">
+                    <div class="car-info-item">
+                        <label>Marca</label>
+                        <div class="car-info-value">{{ brand() }}</div>
+                    </div>
+                    <div class="car-info-item">
+                        <label>Año</label>
+                        <div class="car-info-value">{{ year() }}</div>
+                    </div>
+                </div>
+                <div class="car-info-row">
+                    <div class="car-info-item full-width">
+                        <label>Descripción Completa</label>
+                        <div class="car-info-value">{{ getCarDescription() }}</div>
+                    </div>
+                </div>
+                <div class="car-info-row">
+                    <div class="car-info-item full-width">
+                        <label>Propietario</label>
+                        <div class="car-info-value">{{ student() }}</div>
+                    </div>
+                </div>
+                <div class="car-info-row">
+                    <div class="car-transform-card">
+                        <div class="car-transform-header">Transformaciones del Nombre</div>
+                        <div class="car-transform-body">
+                            <div class="car-transform-item">
+                                <small>Mayúscula (método):</small>
+                                <div class="car-transform-value">{{ student().toUpperCase() }}</div>
+                            </div>
+                            <div class="car-transform-item">
+                                <small>Mayúscula (pipe):</small>
+                                <div class="car-transform-value">{{ student() | uppercase }}</div>
+                            </div>
+                            <div class="car-transform-item">
+                                <small>Capitalizado:</small>
+                                <div class="car-transform-value">{{ studentCapitalized() }}</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="car-actions-card">
+            <div class="car-actions-header">Acciones</div>
+            <div class="car-actions-body">
+                <p>Utiliza los siguientes botones para modificar la información del vehículo:</p>
+                <div class="car-actions-buttons">
+                    <button (click)="changeCar()" class="car-btn car-btn-primary">Cambiar Carro</button>
+                    <button (click)="changeYear()" class="car-btn car-btn-info">Actualizar Año</button>
+                    <button (click)="resetForm()" class="car-btn car-btn-outline">Restablecer</button>
+                </div>
+                <div class="car-status-badge">
+                    <span
+                        [class.car-badge-success]="year() >= 2020"
+                        [class.car-badge-warning]="year() >= 2015 && year() < 2020"
+                        [class.car-badge-danger]="year() < 2015">
+                        @if(year() >= 2020) {
+                            🚀 Vehículo Moderno
+                        } @else if(year() >= 2015) {
+                            ⏰ Vehículo Reciente
+                        } @else {
+                            🕰️ Vehículo Clásico
+                        }
+                    </span>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
